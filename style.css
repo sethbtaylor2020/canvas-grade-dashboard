@@ -1,0 +1,12 @@
+.canvas-grade-box {
+  margin: 8px 12px 10px 12px;
+  padding: 6px 8px;
+  background: #0b6fba;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 14px;
+  z-index: 9999;
+  position: relative;
+}
