@@ -47,7 +47,7 @@ function addGradesToDashboard(grades) {
 
     const gradeBox = document.createElement("div");
     gradeBox.className = "canvas-grade-box";
-    gradeBox.textContent = grade ? `Grade: ${grade}` : "Grade: not available";
+    gradeBox.textContent = grade !== undefined ? `Grade: ${grade}` : "Grade: not available";
 
     const content = card.querySelector(".ic-DashboardCard__box");
 if (content) {
